@@ -44,6 +44,8 @@ Registrar ítem, cantidad, cc etc
 
 ### 2.	Registrar gastos de importación
 
+Se realizan por el modulo de compras -> Importaciones -> Gastos de importación
+
 ### 2.1	Gastos de importación factura proveedor (invoice)
 
 Se debe seleccionar el proveedor y la orden de importación generada previamente en la orden de compra con la TRM de la fecha de la factura
