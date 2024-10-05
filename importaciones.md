@@ -6,7 +6,7 @@ Crear por movimiento contable por libro NIIF unicamente
 
 ![image](https://github.com/user-attachments/assets/50cf6f57-ec7c-4508-a051-d4e17d168a53)
 
-TRM a usar la indicada por la proforma 4100 usd
+TRM a usar: la indicada por la proforma 4100 usd
 Colocar las condiciones de pago de la proforma en fecha de vencimiento
 cuenta de inventario proforma 146540
 En doc de cruce se debe registrar primera inicial del proveedor classy =C Graiman = G segido del número de la preliquidacíon ej C-8, o  G-10
