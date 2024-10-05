@@ -1,0 +1,1 @@
+para el pago de reportes se realiza mediante informe de ventas por vendedor
