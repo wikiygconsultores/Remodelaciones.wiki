@@ -22,7 +22,35 @@ Una vez se haya generado  la liquidación definitiva, se debe reversar la factur
 
 
 
-**liquidación definitiva**
+## **Liquidación definitiva**
+
+Debe estar creado el tercero del proveedor y el de los gastos de importación
+![image](https://github.com/user-attachments/assets/6eb50c3b-8ec9-4752-b636-148702b7d4cb)
+
+Se debe registrar la TRM de las fechas de los registros de las facturas
+![image](https://github.com/user-attachments/assets/5aeee70f-3baa-4ba7-8357-9c04ba3325fe)
+
+
+1.	Orden de compra importación
+Se realiza por orden de compra y se selecciona en operación la 3050 orden compra importación
+Se debe seleccionar plan de gastos de importación la plantilla 4
+Asociar la TRM a la fecha de la declaración de importación
+
+![image](https://github.com/user-attachments/assets/cbeb171d-2e63-4733-81bd-e60af4c1d43d)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Se debe registrar bajo libro fiscal
 
