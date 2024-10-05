@@ -1,6 +1,6 @@
 # Importación
 
-**Importación con factura Proforma**
+## **Importación con factura Proforma**
 
 Crear por movimiento contable por libro NIIF unicamente
 
