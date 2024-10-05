@@ -39,6 +39,21 @@ Asociar la TRM a la fecha de la declaración de importación
 
 ![image](https://github.com/user-attachments/assets/cbeb171d-2e63-4733-81bd-e60af4c1d43d)
 
+Registrar ítem, cantidad, cc etc
+![image](https://github.com/user-attachments/assets/ee966443-f6c9-47b8-a3f0-9b10755e8c78)
+
+2.	Registrar gastos de importación
+2.1	Gastos de importación factura proveedor (invoice)
+Se debe seleccionar el proveedor y la orden de importación generada previamente en la orden de compra con la TRM de la fecha de la factura
+![image](https://github.com/user-attachments/assets/915d7d40-c734-4494-b15d-aca3af9dfb3c)
+
+![image](https://github.com/user-attachments/assets/c83a2292-76a1-4e42-8d6d-9d842d3adc14)
+
+
+
+
+
+
 
 
 
