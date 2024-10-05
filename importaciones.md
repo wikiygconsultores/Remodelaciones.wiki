@@ -10,8 +10,11 @@ Crear por movimiento contable por libro NIIF unicamente
 
 
 **liquidación definitiva**
+
 Se debe registrar bajo libro fiscal
+
 Se realiza cuando tenemos las facturas definitivas. las facturas definitivas son:
+
 El Invoice
 Factura flete maritimo
 Factura de los seguros
