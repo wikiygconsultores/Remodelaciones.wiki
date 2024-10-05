@@ -67,6 +67,8 @@ Se debe visualizar de manera contable de la siguiente manera:
 ![image](https://github.com/user-attachments/assets/74838d3d-f0ac-495e-b8b6-553d9d911af2)
 
 ### 3.	Realizar liquidación definitiva de importación
+Se realiza en el grupo funcional de compras -> Importaciones -> liquidación definitiva de importación
+
 ![image](https://github.com/user-attachments/assets/33f3c1c7-d45e-4d4c-b4f1-edb3953a87c6)
 
 Se visualiza los gastos cargados a la importación y se liquida la orden
