@@ -1,5 +1,26 @@
 Importación
 
+**Importación con factura Proforma**
+Crear por movimiento contable por libro NIIF unicamente
+![image](https://github.com/user-attachments/assets/50cf6f57-ec7c-4508-a051-d4e17d168a53)
+
+
+
+
+**liquidación definitiva**
+Se debe registrar bajo libro fiscal
+Se realiza cuando tenemos las facturas definitivas. las facturas definitivas son:
+El Invoice
+Factura flete maritimo
+Factura de los seguros
+Pago de los tributos aduaneros (IVA - Arancel)
+Pendiente la factura de la CIA (es un porcentaje minimo a lo que tiene los otros gastos y esta estimado)
+
+
+
+
+
+
 1.	PROFORMA, PRELIQUIDACION.
 BUSQUEDA DE CLIENTES EN EL EXTERIOR, A LOS PROVEEDORES EUR Y DÓLAR LOS DEMAS GASTOS.
 India: DOLARES
