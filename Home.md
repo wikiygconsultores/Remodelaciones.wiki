@@ -1,1 +1,1 @@
-Welcome to the Remodelaciones wiki!
+Bienvenido to the Remodelaciones wiki!
