@@ -1,7 +1,9 @@
 Importación
 
 **Importación con factura Proforma**
+
 Crear por movimiento contable por libro NIIF unicamente
+
 ![image](https://github.com/user-attachments/assets/50cf6f57-ec7c-4508-a051-d4e17d168a53)
 
 
