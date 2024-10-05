@@ -15,11 +15,11 @@ Se debe registrar bajo libro fiscal
 
 Se realiza cuando tenemos las facturas definitivas. las facturas definitivas son:
 
-El Invoice
-Factura flete maritimo
-Factura de los seguros
-Pago de los tributos aduaneros (IVA - Arancel)
-Pendiente la factura de la CIA (es un porcentaje minimo a lo que tiene los otros gastos y esta estimado)
+* El Invoice
+* Factura flete maritimo
+* Factura de los seguros
+* Pago de los tributos aduaneros (IVA - Arancel)
+* Pendiente la factura de la CIA (es un porcentaje minimo a lo que tiene los otros gastos y esta estimado)
 
 
 
