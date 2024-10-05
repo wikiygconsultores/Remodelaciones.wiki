@@ -13,7 +13,7 @@ Vs 2605xx de la siguiente forma
 
 Desglosar cuentas por ítem 260540, 260541, 260542, 260543, 260544, 260545, 260546
 
-Se debe reversar la factura proforma realizada anteriormente por movimiento contable una vez se allá generado la liquidación definitiva, tener en cuenta el documento de cruce y que se realiza por libro NIIF
+Una vez se haya generado  la liquidación definitiva, se debe reversar la factura proforma realizada anteriormente por movimiento contable, tener en cuenta el documento de cruce y que se realiza por libro NIIF
 
 ![image](https://github.com/user-attachments/assets/dbd02a31-ed97-4d7c-bb62-73cd4c562dae)
 
