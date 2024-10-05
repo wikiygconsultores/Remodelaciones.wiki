@@ -69,6 +69,7 @@ Se debe visualizar de manera contable de la siguiente manera:
 ### 3.	Realizar liquidación definitiva de importación
 
 Se realiza en el grupo funcional de compras -> Importaciones -> liquidación definitiva de importación
+Se debe seleccionar el proveedor del exterior para que carguen los gastos
 
 ![image](https://github.com/user-attachments/assets/33f3c1c7-d45e-4d4c-b4f1-edb3953a87c6)
 
