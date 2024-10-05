@@ -32,6 +32,7 @@ Se debe registrar la TRM de las fechas de los registros de las facturas
 
 
 1.	Orden de compra importación
+**La persona que realiza esta actividad es la responable de los inventarios (Harold)**
 Se realiza por orden de compra y se selecciona en operación la 3050 orden compra importación
 Se debe seleccionar plan de gastos de importación la plantilla 4
 Asociar la TRM a la fecha de la declaración de importación
